@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "@opentelemetry/instrumentation-redis": "^0.59.0",
-    "@opentelemetry/sdk-node": "^0.211.0",
+    "@opentelemetry/sdk-node": "^0.215.0",
     "@redis/client": "^5.10.0"
   }
 }
